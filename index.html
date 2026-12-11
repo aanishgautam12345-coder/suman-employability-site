@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suman Shrestha – Employability Skills Reflection</title>
+<meta name="claude:search" content="A student employability portfolio webpage for a Consumer Journey marketing module. It holds a 350-word reflection, photo and video evidence grouped by skill (participation, teamwork, networking, career awareness, workload management), a career action plan and Harvard references. Styled like a customer journey map with touchpoint markers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident student portfolio, evidence-led, warm but professional
+   IDEA: a customer journey map – each module activity is a touchpoint on the route
+   PICTURE: real class photos, framed as stops along a drawn route line
+   COLOUR+TYPE: white / deep ink, Ravensbourne teal lanyard green, one hot coral accent; Archivo 800 + Archivo
+   LAYOUT: hero, reflection, journey route, evidence by skill, action plan, references */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#0f1a1c,#eef5f4);--mute:light-dark(#4b5b5e,#a6b7b9);--teal:light-dark(#0f8f84,#3cc7b8);--teal-bg:light-dark(#e3f4f1,#12302d);--coral:light-dark(#e8462b,#ff7a5f);--line:light-dark(#dbe4e3,#24393b);--card:light-dark(#f5f8f8,#152022)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:64ch}
+img,video{display:block;width:100%;border-radius:14px}
+a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px 22px;flex-wrap:wrap;padding:12px max(5vw,16px);font-size:15px;font-weight:500}
+.nav a{color:var(--ink);text-decoration:none;padding:6px 0}.nav a:hover{color:var(--coral)}
+.nav b{margin-right:auto}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav"><div class="wrap"><b>Suman Shrestha</b><a href="#reflection">Reflection</a><a href="#journey">Journey</a><a href="#evidence">Evidence</a><a href="#plan">Action plan</a><a href="#references">References</a></div></nav>
+
+<style>
+.hero{background:var(--teal-bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px)}
+.hero h1 span{color:var(--coral)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.meta li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.hero figure{margin:0;position:relative}
+.hero figure img{aspect-ratio:4/3;object-fit:cover;box-shadow:0 24px 48px -24px rgba(0,0,0,.45)}
+.pin{position:absolute;left:-14px;top:22px;background:var(--coral);color:#fff;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.pin{left:10px}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>From theory to the shop floor: <span>my employability journey</span></h1>
+    <p class="lead">How the Consumer Journey module prepared me for consumer-facing roles in brand and digital marketing, shown through a written reflection and evidence from class, group work and fieldwork.</p>
+    <ul class="meta"><li>Consumer Journey module</li><li>Reflection on Employability Skills (20%)</li><li>LO4</li><li>Ravensbourne University London</li></ul>
+  </div>
+  <figure><span class="pin">Live tutor feedback</span><img src="media/p1.jpg" alt="Our group standing in front of a projected retail-observation slide while the tutor reads feedback"><figcaption>Our group receiving live feedback after presenting a retail observation to the class.</figcaption></figure>
+</div></header>
+
+<style>
+.refl .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,64px)}
+.refl aside{position:sticky;top:80px;align-self:start}
+.count{font-size:48px;font-weight:800;color:var(--teal);line-height:1}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.skills span{background:var(--card);border-left:3px solid var(--coral);padding:6px 12px;font-size:14px;border-radius:4px}
+.text p{max-width:68ch;margin:0 0 1.1em}
+.text p:first-child::first-letter{font-size:3.2em;float:left;line-height:.9;font-weight:800;color:var(--coral);margin:4px 8px 0 0}
+@media(max-width:760px){.refl .wrap{grid-template-columns:1fr}.refl aside{position:static}}
+</style>
+<section class="band refl" id="reflection"><div class="wrap">
+  <aside>
+    <h2>Reflection</h2>
+    <div class="count">336</div><p class="lead" style="margin-top:4px">words, excluding references</p>
+    <div class="skills"><span>Analytical thinking</span><span>Teamwork</span><span>Commercial awareness</span><span>Networking</span><span>Career awareness</span><span>Managing workloads</span></div>
+  </aside>
+  <div class="text"><p>Taking part in the Consumer Journey module has strengthened four employability skills: analytical thinking, teamwork, commercial awareness and workload management. Each supports my goal of a graduate role in brand or digital marketing at a consumer-facing company.</p><p>In Weeks 1 and 2, I analysed what persuades customers to buy two products, then revisited the same decisions using System 1 and System 2 thinking. Kahneman (2011) argues that routine purchases rely on fast, intuitive judgement, while riskier ones trigger slower deliberation. This taught me to justify marketing ideas with behavioural theory rather than opinion, which employers expect in insight, research and planning roles.</p><p>Our Adidas omnichannel presentation developed my teamwork and communication. Dividing the research, agreeing deadlines and presenting jointly showed me that collaboration depends on clear roles. Mapping the Adidas app, website and flagship-store touchpoints also showed how a consistent journey is designed (Lemon and Verhoef, 2016; Kotler, Kartajaya and Setiawan, 2021). Next time, I would agree roles at the first meeting to save time later.</p><p>The O2 store visit gave me first-hand commercial experience. Observing layout, promotions and staff interactions showed how a retailer attracts and converts shoppers, and I could link eye-catching displays near the entrance back to System 1 thinking, turning classroom theory into primary research. Asking and answering questions in a professional setting built my networking confidence and widened my awareness of retail and customer-experience careers.</p><p>The Liverpool FC summative assignment, which required independent research and a structured argument, strengthened my critical thinking and academic writing. Finally, our SOSTAC-based group campaign brought these skills together through situation analysis, STP and measurable objectives (Chaffey and Smith, 2017). Delivering it alongside other deadlines, by breaking the work into weekly tasks and working backwards from submission dates, improved my planning and prioritisation.</p><p>Using Gibbs&#x27; (1988) reflective cycle, I recognise that I learn most when theory is tested in real settings. Next, I will update my LinkedIn profile with these projects, apply for marketing internships and build my data-analysis skills, working towards a graduate consumer-marketing role.</p></div>
+</div></section>
+
+<style>
+.journey{background:var(--card)}
+.route{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;position:relative}
+.route::before{content:"";position:absolute;left:0;right:0;top:15px;border-top:3px dashed var(--teal)}
+.route li{position:relative;padding-top:44px}
+.route li::before{content:"";position:absolute;top:2px;left:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:6px solid var(--coral)}
+.route h3{font-size:18px;margin-bottom:6px}.route p{font-size:15px;color:var(--mute);margin:0 0 8px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--teal)}
+@media(max-width:900px){.route{grid-template-columns:1fr;gap:6px}.route::before{left:13px;right:auto;top:0;bottom:0;border-top:0;border-left:3px dashed var(--teal)}.route li{padding:0 0 18px 50px}}
+</style>
+<section class="band journey" id="journey"><div class="wrap">
+  <h2>My route through the module</h2>
+  <p class="lead">Like a customer journey, each activity was a touchpoint that moved me closer to being job-ready.</p>
+  <ol class="route">
+    <li><h3>Purchase decisions</h3><p>Analysed two products, then re-read the choices through System 1 and System 2 thinking.</p><span class="tag">Analytical thinking</span></li>
+    <li><h3>Adidas omnichannel</h3><p>Group presentation mapping the Adidas app, website and flagship-store touchpoints.</p><span class="tag">Teamwork · Communication</span></li>
+    <li><h3>O2 store visit</h3><p>Fieldwork observing layout, promotions and staff interactions.</p><span class="tag">Commercial awareness · Networking</span></li>
+    <li><h3>Liverpool FC summative</h3><p>Independent research and a structured written argument.</p><span class="tag">Critical thinking</span></li>
+    <li><h3>SOSTAC group campaign</h3><p>Situation analysis, STP and measurable objectives, presented to the class.</p><span class="tag">Planning · Managing workloads</span></li>
+  </ol>
+</div></section>
+
+<style>
+.ev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding:clamp(24px,3vw,40px) 0;border-top:1px solid var(--line);align-items:start}
+.ev:nth-of-type(even) .media{order:2}
+.kind{font-size:14px;font-weight:700;color:var(--coral);margin-bottom:6px}
+.ev p{margin:0 0 .8em;max-width:60ch}
+.ev .learn{background:var(--teal-bg);border-radius:10px;padding:14px 16px;font-size:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair img{aspect-ratio:3/4;object-fit:cover}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tri img{aspect-ratio:3/4;object-fit:cover}
+.vid{max-width:360px;margin:0 auto}.vid video{aspect-ratio:480/848;background:#000}
+.land img{aspect-ratio:16/10;object-fit:cover}
+@media(max-width:760px){.ev{grid-template-columns:1fr}.ev:nth-of-type(even) .media{order:0}}
+</style>
+<section class="band" id="evidence"><div class="wrap">
+  <h2>Evidence of key skills</h2>
+  <p class="lead">Primary evidence from my own class, group and fieldwork activity. The five mandatory skills come first, followed by optional skills.</p>
+
+  <article class="ev">
+    <div class="media land"><img src="media/p3.jpg" alt="Students in a Ravensbourne classroom during a tutor-led workshop"><figcaption>In-class workshop with tutor-led discussion.</figcaption></div>
+    <div><div class="kind">Mandatory · Active participation</div><h3>Showing up and contributing every week</h3>
+      <p>I attended taught sessions and workshops, contributed to class discussion and presented in front of peers and tutors. Presenting the retail observation (top of page) meant answering questions live and responding to feedback on the spot.</p>
+      <p class="learn">What it taught me: participation builds confidence. Each time I spoke in class, presenting to a client or manager felt more realistic and less daunting.</p></div>
+  </article>
+
+  <article class="ev">
+    <div class="media pair"><img src="media/p2.jpg" alt="Three students working together on printed notes and a group sign-off sheet"><img src="media/p6.jpg" alt="Group members presenting an STP slide for the campaign"></div>
+    <div><div class="kind">Mandatory · Teamwork</div><h3>Clear roles make group work join up</h3>
+      <p>For the Adidas and SOSTAC presentations we split the research, set internal deadlines and rehearsed together. The left photo shows us agreeing tasks and signing off our group plan; the right shows the campaign presentation.</p>
+      <p class="learn">What it taught me: collaboration depends on clear roles. Next time I will agree who owns which section at the very first meeting.</p></div>
+  </article>
+
+  <article class="ev">
+    <div class="media vid"><video src="media/storevisit.mp4" poster="media/poster.jpg" controls playsinline preload="metadata"></video><figcaption>Video: our store visit, questioning a staff member on the shop floor.</figcaption></div>
+    <div><div class="kind">Mandatory · Networking</div><h3>Asking real questions on the shop floor</h3>
+      <p>During the O2 store visit we spoke with retail staff about how the store attracts shoppers, how products are displayed and how the team supports the customer experience. This was primary research, not a textbook case.</p>
+      <p class="learn">What it taught me: networking is a skill, not luck. Preparing questions in advance made me comfortable speaking with professionals I had never met.</p></div>
+  </article>
+
+  <article class="ev">
+    <div class="media land"><img src="media/poster.jpg" alt="Store floor with sportswear displays during the visit" style="aspect-ratio:3/4;max-width:300px;margin:0 auto"></div>
+    <div><div class="kind">Mandatory · Career awareness and preparation</div><h3>Seeing the jobs behind the brand</h3>
+      <p>Watching staff interactions, merchandising and promotions showed me the range of roles behind one customer journey: visual merchandising, retail management, CRM, customer experience and brand marketing.</p>
+      <p>It confirmed my goal: a graduate role in consumer marketing, where I can combine behavioural insight with data. My action plan below turns this into concrete steps.</p>
+      <p class="learn">What it taught me: career readiness means knowing which roles exist and what skills each one needs.</p></div>
+  </article>
+
+  <article class="ev">
+    <div class="media tri"><img src="media/p4.jpg" alt="Presenter explaining the STP slide"><img src="media/p5.jpg" alt="Wider view of the group campaign presentation"><img src="media/p6.jpg" alt="Group members listening during the presentation"></div>
+    <div><div class="kind">Mandatory · Managing workloads</div><h3>Delivering a campaign alongside other deadlines</h3>
+      <p>The SOSTAC group campaign ran at the same time as the Liverpool FC summative and other modules. I broke the work into weekly tasks and worked backwards from submission dates so that the group presentation and individual work both landed on time.</p>
+      <p class="learn">What it taught me: planning backwards from a deadline, with time left for review, is what keeps quality high under pressure.</p></div>
+  </article>
+
+  <article class="ev">
+    <div class="media land"><img src="media/p4.jpg" alt="STP slide: segment, target and position for the campaign" style="aspect-ratio:4/3;object-position:top"></div>
+    <div><div class="kind">Optional · Analytical thinking and commercial awareness</div><h3>Applying theory to practice</h3>
+      <p>Our STP slide segmented design-conscious shoppers, practical upgraders and mobile-first creators, targeted UK adults aged 18–30 and positioned the product as a distinctive everyday phone. It applies SOSTAC situation analysis (Chaffey and Smith, 2017) and System 1 versus System 2 thinking (Kahneman, 2011): distinctive design grabs fast attention, but value and trust win the slower decision.</p>
+      <p class="learn">What it taught me: employers value marketing recommendations backed by theory and evidence, not opinion.</p></div>
+  </article>
+</div></section>
+
+<style>
+.plan{background:var(--ink);color:var(--bg)}
+.plan .lead{color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.steps div{border-top:4px solid var(--coral);padding-top:14px}
+.steps b{display:block;font-size:19px;margin-bottom:6px}
+.steps p{margin:0;font-size:16px;opacity:.85}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band plan" id="plan"><div class="wrap">
+  <h2>Career action plan</h2>
+  <p class="lead">Next steps towards a graduate role in consumer marketing.</p>
+  <div class="steps">
+    <div><b>Build my LinkedIn</b><p>Add the Adidas, store visit and SOSTAC campaign projects, and connect with professionals met through the module.</p></div>
+    <div><b>Apply for internships</b><p>Target brand, digital and customer-experience marketing internships and placements.</p></div>
+    <div><b>Strengthen data skills</b><p>Complete an analytics certification so I can back consumer insight with data.</p></div>
+  </div>
+</div></section>
+
+<style>
+.refs ul{padding-left:1.2em;max-width:80ch}.refs li{margin-bottom:.6em;font-size:16px}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+</style>
+<section class="band refs" id="references"><div class="wrap">
+  <h2>References</h2>
+  <ul>
+    <li>Chaffey, D. and Smith, P.R. (2017) <i>Digital marketing excellence: planning, optimizing and integrating online marketing</i>. 5th edn. Abingdon: Routledge.</li>
+    <li>Gibbs, G. (1988) <i>Learning by doing: a guide to teaching and learning methods</i>. Oxford: Further Education Unit, Oxford Polytechnic.</li>
+    <li>Kahneman, D. (2011) <i>Thinking, fast and slow</i>. New York: Farrar, Straus and Giroux.</li>
+    <li>Kotler, P., Kartajaya, H. and Setiawan, I. (2021) <i>Marketing 5.0: technology for humanity</i>. Hoboken, NJ: Wiley.</li>
+    <li>Lemon, K.N. and Verhoef, P.C. (2016) ‘Understanding customer experience throughout the customer journey’, <i>Journal of Marketing</i>, 80(6), pp. 69–96.</li>
+  </ul>
+  <p class="lead">Primary evidence: photographs and video taken by our group during module sessions and the store visit, 2026.</p>
+</div></section>
+<footer><div class="wrap">Suman Shrestha · Consumer Journey module · Reflection on Employability Skills</div></footer>
+</body>
+</html>
